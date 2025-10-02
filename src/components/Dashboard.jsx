@@ -31,7 +31,7 @@ const Dashboard = () => {
             {/* top */}
             <div className=' h-[10vh] grid grid-cols-2'>
                 <div className="left flex justify-start items-center gap-3 pl-3 bg-white">
-                    <div className='profileImage h-10 w-10 bg-purple-500 rounded-full'><FaCircleUser className='text-[2.5rem] px-1 text-white'/></div>
+                    <div className='profileImage h-10 w-10 bg-purple-500 rounded-full'><FaCircleUser className='text-[2.5rem] px-1 text-white' /></div>
                     <div className="profileName">
                         <h1 className='text-sm font-bold'>Hello, OBI</h1>
                         <h1 className='text-sm'>Welcome, let's make payment</h1>
@@ -59,7 +59,7 @@ const Dashboard = () => {
             </div>
 
             {/* middle */}
-            <div className='bg-gray-100 h-[80vh] grid grid-cols-2'>
+            <div className='bg-blue-100 h-[80vh] grid grid-cols-2'>
                 <div className="left mt-[2rem] h-[13vh] rounded-l-[9px] flex justify-start items-center px-3 ml-3.5 bg-green-600">
                     <p className='flex relative bottom-5 items-center text-white gap-2'><FaCircleCheck />Available Balance</p>
                     <p className='text-[2rem] relative right-[9rem] mt-9 text-white'>****</p>
@@ -68,8 +68,10 @@ const Dashboard = () => {
                     <p className='text-white relative left-16 mt-2'>Transaction History</p>
                     <p className='mt-[2.3rem] bg-white h-[2rem] relative right-8 rounded-3xl text-green-600 font-semibold'>+ Add Money</p>
                 </div>
-                <div className="mid1 gap-[12rem] ml-[1.4rem] bg-white h-[15vh] w-[90vw] rounded-2xl items-center grid grid-cols-3 font-semibold relative top-[-6rem]">
-                    <button className='py-2 cursor-pointer ml-[2.3rem] h-[100%] w-[100%] flex flex-col justify-center items-center'>
+                <div className="mid1 gap-[12rem] ml-[1.4rem] bg-red-500 h-[15vh] w-[90vw] rounded-2xl items-center flex flex-col font-semibold  relative top-[-6rem]">
+
+<div className='grid grid-cols-3 bg-yellow-500 w-[inherit]'>
+    <button className='py-2 cursor-pointer  h-[100%] w-[100%] flex flex-col justify-center items-center'>
                         <FaCircleUser className='bg-green-100 p-2 text-green-700 text-[2.5rem] rounded-[0.5rem]' />
                         <h1>ToOpay</h1>
                     </button>
@@ -77,44 +79,50 @@ const Dashboard = () => {
                         <RiBankFill className='bg-green-100 p-2 text-green-700 text-[2.5rem]  rounded-[0.5rem]' />
                         <h1>ToBank</h1>
                     </button>
-                    <button className='cursor-pointe relative left-[-2rem] h-[100%] w-[100%] flex flex-col justify-center items-center'>
+                    <button className='cursor-pointer relative  h-[100%] w-[100%] flex flex-col justify-center items-center'>
                         <FaMoneyBills className='bg-green-100 p-2 text-green-700 text-[2.5rem] rounded-[0.5rem]' />
                         <h1>Withdraw</h1>
                     </button>
+
+</div>
+                    
+
+
+
                     <div className="mid2 bg-white h-[25vh] w-[90vw] rounded-2xl px-2 grid grid-cols-4 relative  top-[-8rem]">
-                    <button className='cursor-pointer ml-[2.3rem] h-[100%] w-[100%] flex flex-col py-2 items-center relative left-[-3rem]'>
-                        <FaPhoneFlip className='bg-green-100 p-2 text-green-700 text-[2.5rem] rounded-[0.5rem]' />
-                        <h1>Airtime</h1>
-                    </button>
-                    <button className='cursor-pointer ml-[2.3rem] h-[100%] w-[100%] flex flex-col py-2 items-center relative left-[-3rem]'>
-                        <FaSimCard className='bg-green-100 p-2 text-green-700 text-[2.5rem] rounded-[0.5rem]' />
-                        <h1>Data</h1>
-                    </button>
-                    <button className='cursor-pointer ml-[2.3rem] h-[100%] w-[100%] flex flex-col py-2 items-center relative left-[-3rem]'>
-                        <FaCoins className='bg-green-100 p-2 text-green-700 text-[2.5rem] rounded-[0.5rem]' />
-                        <h1>Spend & Save</h1>
-                    </button>
-                    <button className='cursor-pointer ml-[2.3rem] h-[100%] w-[100%] flex flex-col py-2 items-center relative left-[-3rem]'>
-                        <FaLightbulb className='bg-green-100 p-2 text-green-700 text-[2.5rem] rounded-[0.5rem]' />
-                        <h1>Electricity</h1>
-                    </button>
-                    <button className='cursor-pointer ml-[2.3rem] h-[100%] w-[100%] flex flex-col py-2 items-center relative left-[-3rem]'>
-                        <FaHandHoldingDollar className='bg-green-100 p-2 text-green-700 text-[2.5rem] rounded-[0.5rem]' />
-                        <h1>Financial</h1>
-                    </button>
-                    <button className='cursor-pointer ml-[2.3rem] h-[100%] w-[100%] flex flex-col py-2 items-center relative left-[-3rem]'>
-                        <FaUsers className='bg-green-100 p-2 text-green-700 text-[2.5rem] rounded-[0.5rem]' />
-                        <h1>Invitation</h1>
-                    </button>
-                    <button className='cursor-pointer ml-[2.3rem] h-[100%] w-[100%] flex flex-col py-2 items-center relative left-[-3rem]'>
-                        <FaCalendarCheck className='bg-green-100 p-2 text-green-700 text-[2.5rem] rounded-[0.5rem]' />
-                        <h1>Check-in</h1>
-                    </button>
-                    <button className='cursor-pointer ml-[2.3rem] h-[100%] w-[100%] flex flex-col py-2 items-center relative left-[-3rem]'>
-                        <FaIcons className='bg-green-100 p-2 text-green-700 text-[2.5rem] rounded-[0.5rem]' />
-                        <h1>More</h1>
-                    </button>
-                </div>
+                        <button className='cursor-pointer ml-[2.3rem] h-[100%] w-[100%] flex flex-col py-2 items-center relative left-[-3rem]'>
+                            <FaPhoneFlip className='bg-green-100 p-2 text-green-700 text-[2.5rem] rounded-[0.5rem]' />
+                            <h1>Airtime</h1>
+                        </button>
+                        <button className='cursor-pointer ml-[2.3rem] h-[100%] w-[100%] flex flex-col py-2 items-center relative left-[-3rem]'>
+                            <FaSimCard className='bg-green-100 p-2 text-green-700 text-[2.5rem] rounded-[0.5rem]' />
+                            <h1>Data</h1>
+                        </button>
+                        <button className='cursor-pointer ml-[2.3rem] h-[100%] w-[100%] flex flex-col py-2 items-center relative left-[-3rem]'>
+                            <FaCoins className='bg-green-100 p-2 text-green-700 text-[2.5rem] rounded-[0.5rem]' />
+                            <h1>Spend & Save</h1>
+                        </button>
+                        <button className='cursor-pointer ml-[2.3rem] h-[100%] w-[100%] flex flex-col py-2 items-center relative left-[-3rem]'>
+                            <FaLightbulb className='bg-green-100 p-2 text-green-700 text-[2.5rem] rounded-[0.5rem]' />
+                            <h1>Electricity</h1>
+                        </button>
+                        <button className='cursor-pointer ml-[2.3rem] h-[100%] w-[100%] flex flex-col py-2 items-center relative left-[-3rem]'>
+                            <FaHandHoldingDollar className='bg-green-100 p-2 text-green-700 text-[2.5rem] rounded-[0.5rem]' />
+                            <h1>Financial</h1>
+                        </button>
+                        <button className='cursor-pointer ml-[2.3rem] h-[100%] w-[100%] flex flex-col py-2 items-center relative left-[-3rem]'>
+                            <FaUsers className='bg-green-100 p-2 text-green-700 text-[2.5rem] rounded-[0.5rem]' />
+                            <h1>Invitation</h1>
+                        </button>
+                        <button className='cursor-pointer ml-[2.3rem] h-[100%] w-[100%] flex flex-col py-2 items-center relative left-[-3rem]'>
+                            <FaCalendarCheck className='bg-green-100 p-2 text-green-700 text-[2.5rem] rounded-[0.5rem]' />
+                            <h1>Check-in</h1>
+                        </button>
+                        <button className='cursor-pointer ml-[2.3rem] h-[100%] w-[100%] flex flex-col py-2 items-center relative left-[-3rem]'>
+                            <FaIcons className='bg-green-100 p-2 text-green-700 text-[2.5rem] rounded-[0.5rem]' />
+                            <h1>More</h1>
+                        </button>
+                    </div>
 
                 </div>
             </div>
